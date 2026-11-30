@@ -1,0 +1,149 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Dr Sackey Veterinary Clinic · East Legon, Accra</title>
+<meta name="description" content="Dr Sackey Veterinary Clinic, a private small animal veterinary practice in East Legon, Accra, near A&amp;C Mall. Open every day. WhatsApp or call 055 204 6928.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Signika:wght@500;600;700&family=Cabin:wght@400;500;600;700&display=swap">
+<style>
+/* Dr Sackey (Nov 30 2026). Skeleton: their green shelves with lilac panels. Round emblem hero, chat booking, patient stories, hours bars. See ../SIMILARITY.md */
+:root { --g: #14653b; --deep: #0e4529; --leaf: #4fc24a; --lime: #9cc23a; --lilac: #ddd5ea; --lil2: #ece6f4; --white: #fdfefb; --ink: #17291f; --mute: #4f6157; --sun: #ffe08a; --d: "Signika", sans-serif; --b: "Cabin", sans-serif;
+  --tile: linear-gradient(#dfe9e1 2px, #0000 2px) 0 0/120px 70px, linear-gradient(90deg, #dfe9e1 2px, #0000 2px) 0 0/120px 70px; }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--white); color: var(--ink); font: 400 18px/1.6 var(--b); overflow-x: clip; }
+h1, h2, h3, p, ol, ul { margin: 0; padding: 0; } h1, h2, h3 { font-family: var(--d); line-height: 1.08; text-wrap: balance; }
+a { color: inherit; } img { display: block; object-fit: cover; } button { font: inherit; color: inherit; }
+:focus-visible { outline: 3px solid var(--deep); outline-offset: 3px; }
+.skip { position: absolute; left: -999px; }
+.emb { position: fixed; left: 22px; top: 18px; z-index: 30; }
+.emb > summary { list-style: none; cursor: pointer; display: flex; align-items: center; gap: 10px; background: #fff; border-radius: 40px; padding: 4px 18px 4px 4px; box-shadow: 0 4px 18px #0e452933; font: 600 17px var(--d); }
+.emb > summary::-webkit-details-marker { display: none; } .emb img { width: 52px; height: 52px; border-radius: 50%; }
+.emb nav { position: absolute; left: 0; top: 68px; width: 270px; background: #fff; border-radius: 20px; padding: 10px 24px; box-shadow: 0 16px 40px #0e452940; }
+.emb nav a { display: block; padding: 13px 0; font: 600 21px var(--d); text-decoration: none; } .emb nav a + a { border-top: 1px solid var(--lilac); }
+.hero { position: relative; padding: 96px 20px 74px; text-align: center; background: radial-gradient(circle at 50% 36%, #d9efb6 0, #d9efb600 46%), var(--tile), #f3f9f1; overflow: hidden; }
+.round { position: relative; width: min(86vw, 450px); margin: 0 auto; }
+.round img { width: 78%; height: auto; aspect-ratio: 1; border-radius: 50%; margin: auto; position: relative; top: 0; border: 8px solid #fff; box-shadow: 0 16px 40px #0e45292e; }
+.round { aspect-ratio: 1; display: grid; place-items: center; }
+.round svg { position: absolute; inset: 0; width: 100%; height: 100%; animation: turn 70s linear infinite; } .round text { font: 700 25.5px var(--d); fill: var(--g); letter-spacing: 3.1px; }
+@keyframes turn { to { transform: rotate(360deg); } }
+h1 { font-size: clamp(40px, 5.8vw, 78px); color: var(--deep); margin-top: 18px; }
+.hero p { font-size: 20px; max-width: 46ch; margin: 14px auto 24px; }
+.go { display: inline-block; background: var(--g); color: #fff; font: 600 20px/1.2 var(--d); padding: 18px 34px; border-radius: 18px; text-decoration: none; border: 0; cursor: pointer; } .go:hover { background: var(--deep); }
+.or { display: block; margin-top: 14px; font-weight: 600; } .or a { display: inline-block; padding: 10px 4px; }
+.trail { position: absolute; width: 190px; opacity: .5; fill: var(--lime); pointer-events: none; } .t1 { left: 4%; bottom: 30px; } .t2 { right: 4%; top: 120px; transform: rotate(160deg); }
+.chat { background: radial-gradient(#ffffff80 8px, #0000 9px) 0 0/90px 90px, radial-gradient(#ffffff59 4px, #0000 5px) 45px 40px/90px 90px, #cdeab0; padding: 96px 20px; }
+.chat h2, .shelf h2, .tales h2, .visit h2 { font-size: clamp(36px, 4.8vw, 62px); color: var(--deep); }
+.chat h2 { text-align: center; } .chat > p { text-align: center; margin: 10px 0 34px; }
+.talk { max-width: 720px; margin: auto; background: var(--white); border-radius: 30px; padding: clamp(20px, 4vw, 44px); box-shadow: 0 22px 50px #0e452926; }
+.bub { max-width: 84%; width: fit-content; padding: 12px 18px; border-radius: 20px 20px 20px 4px; background: var(--lil2); margin-bottom: 10px; font-size: 19px; overflow-wrap: anywhere; }
+.bub.me { margin-left: auto; background: var(--g); color: #fff; border-radius: 20px 20px 4px 20px; }
+.opts { display: flex; flex-wrap: wrap; gap: 10px; margin: 14px 0 4px; }
+.opts button { min-height: 50px; padding: 10px 20px; border: 2px solid var(--g); background: #fff; border-radius: 16px; font-weight: 600; cursor: pointer; } .opts button:hover { background: #e7f4d5; }
+.opts input { flex: 1 1 220px; min-width: 0; min-height: 50px; padding: 8px 16px; border: 2px solid var(--g); border-radius: 16px; font: 500 18px var(--b); background: #fff; color: var(--ink); } .opts .fill { background: var(--g); color: #fff; } .opts .fill:hover { background: var(--deep); }
+.err { color: #a11d2b; font-weight: 600; width: 100%; } .back { border: 0; background: none; text-decoration: underline; padding: 12px 0; min-height: 44px; cursor: pointer; }
+.shelf { background: linear-gradient(var(--white), #f0f6ec); padding: 100px clamp(16px, 5vw, 80px); } .shelf h2 { max-width: 18ch; margin-bottom: 36px; }
+.unit { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 12px; background: var(--leaf); padding: 12px; border-radius: 12px; max-width: 1300px; margin: auto; box-shadow: 0 20px 44px #0e452924; }
+.unit > * { background: linear-gradient(#cfc5e0, var(--lilac) 26px, var(--lil2)); min-height: 250px; overflow: hidden; border-radius: 3px; position: relative; }
+.unit .pic img { position: absolute; inset: 0; width: 100%; height: 100%; } .unit .tall { grid-row: span 2; } .unit .wide { grid-column: span 2; }
+.cub { padding: 30px 28px; display: flex; flex-direction: column; justify-content: flex-end; } .cub h3 { font-size: 30px; color: var(--deep); } .cub p { margin-top: 8px; } .cub.wide h3 { font-size: clamp(32px, 3.6vw, 48px); }
+.base { grid-column: 1 / -1; min-height: 64px !important; background: repeating-linear-gradient(90deg, #3fae3c 0 calc(25% - 3px), #35993a calc(25% - 3px) 25%) !important; }
+.tales { background: radial-gradient(#7a4f2f 2px, #0000 2.4px) 0 0/34px 30px, radial-gradient(#fff 2.4px, #0000 3px) 12px 14px/26px 34px, radial-gradient(#2f2a24 1.6px, #0000 2px) 20px 6px/42px 38px, radial-gradient(#d8a26a 3px, #0000 3.4px) 7px 22px/48px 44px, #f3d9ba; padding: 100px clamp(16px, 5vw, 80px); }
+.sheet { max-width: 1100px; margin: auto; background: #fffaf2; border-radius: 30px; padding: clamp(26px, 5vw, 70px); }
+.sheet details { border-top: 2px solid #ecd3b2; } .sheet details:first-of-type { margin-top: 30px; }
+.sheet summary { list-style: none; cursor: pointer; padding: 20px 0; font: 600 clamp(24px, 2.8vw, 34px)/1.15 var(--d); color: var(--g); display: flex; justify-content: space-between; gap: 18px; } .sheet summary::-webkit-details-marker { display: none; } .sheet summary::after { content: "+"; font-size: 36px; line-height: .8; } .sheet [open] summary::after { content: "\2212"; }
+.sheet blockquote { margin: 0 0 26px; font-size: 20px; max-width: 64ch; } .sheet cite { display: block; font-style: normal; color: var(--mute); font-size: 17px; margin-top: 8px; }
+.sheet details.one summary { font-size: clamp(34px, 5vw, 60px); } .sheet details.one blockquote { font-size: 23px; }
+.legacy { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); background: repeating-linear-gradient(100deg, #ffffff0a 0 60px, #0000 60px 120px), var(--deep); color: #fff; align-items: center; }
+.legacy > div { padding: clamp(40px, 7vw, 110px); } .legacy h2 { font-size: clamp(40px, 5.2vw, 70px); } .legacy p { margin-top: 18px; font-size: 20px; max-width: 40ch; } .legacy small { display: block; margin-top: 16px; color: #cfe3d4; font-size: 16px; }
+.legacy figure { margin: clamp(24px, 4vw, 60px); background: #fff; padding: 14px 14px 18px; transform: rotate(-2deg); box-shadow: 0 20px 44px #0006; color: var(--ink); } .legacy img { width: 100%; aspect-ratio: 16/9.6; } .legacy figcaption { padding: 10px 4px 0; font-size: 17px; }
+.visit { background: var(--tile), #f3f9f1; padding: 100px clamp(16px, 5vw, 80px) 90px; position: relative; overflow: hidden; } .visit > div { max-width: 1100px; margin: auto; position: relative; }
+.visit .at { font-size: 21px; margin: 14px 0 40px; max-width: 46ch; background: #f3f9f1; width: fit-content; }
+.bars { list-style: none; background: #fff; border-radius: 24px; padding: 22px clamp(18px, 3vw, 40px); box-shadow: 0 12px 34px #0e45291c; }
+.bars li { display: grid; grid-template-columns: 110px 1fr; align-items: center; gap: 14px; padding: 6px 0; } .bars span { position: relative; height: 38px; background: #eef5ea; border-radius: 10px; display: block; } .bars i { position: absolute; top: 0; bottom: 0; background: var(--lime); border-radius: 10px; font: 600 16px/38px var(--b); padding-left: 12px; white-space: nowrap; color: var(--ink); } .bars .now { font-weight: 700; } .bars .now i { background: var(--g); color: #fff; }
+.do { display: flex; flex-wrap: wrap; gap: 14px 30px; margin-top: 34px; align-items: center; } .do a:not(.go) { font-weight: 600; padding: 10px 0; }
+@media (max-width: 760px) {
+  .emb { left: 12px; top: 12px; } .hero { padding: 84px 18px 54px; } .trail { width: 110px; } .t1 { display: none; } .t2 { top: 70px; right: -20px; }
+  .chat, .shelf, .tales, .visit { padding-block: 70px; } .chat { padding-inline: 14px; } .unit { grid-template-columns: 1fr 1fr; } .unit .tall { grid-row: auto; grid-column: 1 / -1; min-height: 360px; } .unit > * { min-height: 170px; } .cub { padding: 22px 18px; } .cub h3 { font-size: 25px; }
+  .legacy { grid-template-columns: minmax(0, 1fr); } .legacy > div { padding: 64px 22px 10px; } .bars li { grid-template-columns: 52px 1fr; gap: 10px; } .bars b span.l { display: none; } .unit .last { grid-column: 1 / -1; min-height: 130px; } .visit > .trail { display: none; } .bars i { font-size: 15px; padding-left: 8px; }
+}
+@media (prefers-reduced-motion: reduce) { .round svg { animation: none; } html { scroll-behavior: auto; } }
+.bars b span { all: unset; } @media (max-width: 760px) { .bars b span.l { display: none; } .round { width: min(92vw, 400px); } }
+@media (min-width: 761px) { .round { width: min(440px, 52vh); min-width: 330px; } .hero { padding-top: 40px; padding-bottom: 50px; } }
+.shelf { background: url("data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' width='320' height='260'><g fill='%2314653b' opacity='.1'><g transform='translate(10 60) rotate(0)'><ellipse cx='26' cy='90' rx='13' ry='10'/><ellipse cx='10' cy='77' rx='5' ry='7'/><ellipse cx='21' cy='70' rx='5' ry='7'/><ellipse cx='33' cy='70' rx='5' ry='7'/><ellipse cx='43' cy='78' rx='5' ry='7'/></g><g transform='translate(80 10) rotate(12)'><ellipse cx='26' cy='90' rx='13' ry='10'/><ellipse cx='10' cy='77' rx='5' ry='7'/><ellipse cx='21' cy='70' rx='5' ry='7'/><ellipse cx='33' cy='70' rx='5' ry='7'/><ellipse cx='43' cy='78' rx='5' ry='7'/></g><g transform='translate(150 70) rotate(0)'><ellipse cx='26' cy='90' rx='13' ry='10'/><ellipse cx='10' cy='77' rx='5' ry='7'/><ellipse cx='21' cy='70' rx='5' ry='7'/><ellipse cx='33' cy='70' rx='5' ry='7'/><ellipse cx='43' cy='78' rx='5' ry='7'/></g><g transform='translate(225 15) rotate(12)'><ellipse cx='26' cy='90' rx='13' ry='10'/><ellipse cx='10' cy='77' rx='5' ry='7'/><ellipse cx='21' cy='70' rx='5' ry='7'/><ellipse cx='33' cy='70' rx='5' ry='7'/><ellipse cx='43' cy='78' rx='5' ry='7'/></g></g></svg>"), linear-gradient(#fdfefb, #f0f6ec); }
+.chat > p { background: #cdeab0; width: fit-content; max-width: 100%; margin-inline: auto; padding: 0 12px; border-radius: 12px; }
+@media (max-width: 760px) { .hero .trail { display: none; } }
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+<details class="emb"><summary><img src="img/logo.webp" alt="">Menu</summary><nav><a href="#chat">Tell us what’s wrong</a><a href="#help">How we help</a><a href="#tales">Patient stories</a><a href="#legacy">Two generations</a><a href="#visit">Hours and directions</a></nav></details>
+<header class="hero">
+<svg class="trail t1" viewBox="0 0 200 120" aria-hidden="true"><g id="pw"><ellipse cx="26" cy="90" rx="13" ry="10"/><ellipse cx="10" cy="77" rx="5" ry="7"/><ellipse cx="21" cy="70" rx="5" ry="7"/><ellipse cx="33" cy="70" rx="5" ry="7"/><ellipse cx="43" cy="78" rx="5" ry="7"/></g><use href="#pw" x="55" y="-34"/><use href="#pw" x="105" y="4"/><use href="#pw" x="150" y="-50"/></svg>
+<svg class="trail t2" viewBox="0 0 200 120" aria-hidden="true"><use href="#pw"/><use href="#pw" x="55" y="-34"/><use href="#pw" x="105" y="4"/><use href="#pw" x="150" y="-50"/></svg>
+<div class="round"><svg viewBox="0 0 450 450" aria-hidden="true"><defs><path id="c" d="M225 225m-194 0a194 194 0 1 1 388 0a194 194 0 1 1-388 0"/></defs><text><textPath href="#c" textLength="1200">DR SACKEY VETERINARY CLINIC ● EAST LEGON, ACCRA ● OPEN EVERY DAY ● </textPath></text></svg><img src="img/hero.webp" alt="Two people at the clinic smiling, each holding a ginger kitten" width="585" height="585"></div>
+<h1>Who isn’t feeling well?</h1>
+<p>Small animal vet in East Legon, near A&amp;C Mall. <b id="today">Open every day, Sundays from 12.</b></p>
+<a class="go" href="#chat">Tell us what’s wrong</a><span class="or">or call <a href="tel:+233552046928">055 204 6928</a></span>
+</header>
+<main>
+<section class="chat" id="chat"><h2>Tell us about your pet</h2><p>Four quick questions, then it opens in WhatsApp for you to send.</p><div class="talk"><div id="log" aria-live="polite"></div><div class="opts" id="opts"></div><button class="back" id="back" type="button" hidden>Change my last answer</button></div></section>
+<section class="shelf" id="help"><h2>How we help</h2><div class="unit">
+<div class="pic tall"><img src="img/cat.webp" alt="A vet at the clinic holding a long-haired cat" style="object-position:40% 50%"></div>
+<div class="cub wide"><h3>Vaccinations and check-ups</h3><p>“Took my puppy max for his vaccinations! Patient knowledgeable veterinarians”<br>Tess “TMP_Kiss” Atta, Google review</p></div>
+<div class="cub"><h3>Treatment and surgery</h3><p>When something is wrong, big or small.</p></div>
+<div class="pic"><img src="img/guinea.webp" alt="A vet in green scrubs holding a guinea pig" style="object-position:50% 12%"></div>
+<div class="cub"><h3>Pets that travel</h3><p>Small animal import and export.</p></div>
+<div class="pic"><img src="img/dog.webp" alt="A fluffy golden dog sitting on a terrazzo floor" style="object-position:50% 28%"></div>
+<div class="cub last"><h3>Not only dogs and cats</h3><p>Guinea pigs get checked here too.</p></div>
+<div class="base" aria-hidden="true"></div></div></section>
+<section class="tales" id="tales"><div class="sheet"><h2>They went home happy</h2>
+<details class="one" open><summary>The kitten who passed out</summary><blockquote>“I phoned Dr Sackey’s office and I was asked to rush him over. … Immediately I arrived, Dr. Sackey sprung to action. Fast forward its 8pm as I type this. I’m happy to report my dying kitty didn’t die anymore thanks to Dr Sackey.”<cite>Miss Chemy, Google review</cite></blockquote></details>
+<details><summary>Faith, who walks again</summary><blockquote>“Faith the female needed extensive care. She even had a damaged spine. Dr. Sackey has nursed her back to health. She walks with a limp, but today, she is happy and active, thanks to Dr. Sackey.”<cite>Majorie Watt, Google review</cite></blockquote></details>
+<details><summary>A 15-year-old cat</summary><blockquote>“He was gentle and caring with our old fellow … Would highly recommend, as our elderly cat has made a full recovery.”<cite>M M, Google review</cite></blockquote></details>
+<details><summary>Ms. Kitty and her kittens</summary><blockquote>“Excellent and compassionate care for Ms.Kitty and her kittens. Spay surgery was done well. The 2 days follow up for antibiotics and painkiller got Ms. Kitty back to normal.”<cite>Christy Hall-Holt, Google review</cite></blockquote></details></div></section>
+<section class="legacy" id="legacy"><div><h2>Two generations of caring for animals</h2><p>“Dr. Sackey is the second generation veterinarian owner of the clinic.”</p><small>Christy Hall-Holt, Google review</small></div><figure><img src="img/album.webp" alt="An old photo of a vet treating a leopard"><figcaption>From the clinic’s own album: a leopard on the table.</figcaption></figure></section>
+<section class="visit" id="visit"><svg class="trail" style="right:3%;top:60px" viewBox="0 0 200 120" aria-hidden="true"><use href="#pw"/><use href="#pw" x="55" y="-34"/><use href="#pw" x="105" y="4"/><use href="#pw" x="150" y="-50"/></svg><div><h2>Come and see us</h2><p class="at">Nikoi Street, East Legon, near A&amp;C Mall. The Google pin takes you there.</p><ol class="bars" id="bars"></ol><div class="do"><a class="go" href="https://www.google.com/maps/search/?api=1&amp;query=Dr+Sackey+Veterinary+Clinic+Accra">Get directions</a><a href="tel:+233552046928">055 204 6928</a><a href="mailto:drsackeyvet@gmail.com">drsackeyvet@gmail.com</a><a href="https://www.instagram.com/drsackeyvet/">@drsackeyvet</a></div></div></section>
+</main>
+<script>
+(function () {
+  const $ = i => document.getElementById(i), E = (t, c, x) => { const e = document.createElement(t); if (c) e.className = c; if (x) e.textContent = x; return e; };
+  const H = [['Sunday', 12, 17], ['Monday', 8, 17.5], ['Tuesday', 7.5, 18.5], ['Wednesday', 8, 18.5], ['Thursday', 8, 17.5], ['Friday', 7.5, 18.5], ['Saturday', 8, 17]];
+  const T = h => h === 12 ? '12 pm' : (Math.floor((h + 11) % 12) + 1) + (h % 1 ? ':30' : '') + (h >= 12 ? ' pm' : ' am'), gh = new Date(), day = gh.getUTCDay();
+  $('today').textContent = 'Open today ' + T(H[day][1]) + ' to ' + T(H[day][2]) + '.';
+  [1, 2, 3, 4, 5, 6, 0].forEach(k => { const [n, a, b] = H[k], li = E('li', k === day ? 'now' : ''), s = E('span'), i = E('i', '', T(a) + ' to ' + T(b)); i.style.left = (a - 7) / 12 * 100 + '%'; i.style.right = (19 - b) / 12 * 100 + '%'; s.append(i); const bb = E('b', '', n.slice(0, 3)); bb.append(E('span', 'l', n.slice(3))); if (k === day) i.textContent = 'Today, ' + i.textContent; li.append(bb, s); $('bars').append(li); });
+  const Q = [
+    { k: 'kind', q: 'Hello! Who is it for?', o: ['Dog', 'Cat', 'Another animal'] },
+    { k: 'name', q: 'What’s their name?', input: 'Your pet’s name', max: 30 },
+    { k: 'need', q: 'What do they need?', o: ['They’re sick or hurt', 'Vaccination', 'Surgery', 'Travel papers', 'Just a check-up'] },
+    { k: 'when', q: 'When would you like to come?', o: ['Today', 'Tomorrow', 'Another day'] }];
+  let A = [];
+  function draw(focus) {
+    const log = $('log'), op = $('opts'); log.textContent = ''; op.textContent = '';
+    A.forEach((a, i) => log.append(E('div', 'bub', Q[i].q), E('div', 'bub me', a))); $('back').hidden = !A.length;
+    if (A.length < Q.length) {
+      const q = Q[A.length]; log.append(E('div', 'bub', q.q));
+      if (q.o) q.o.forEach(x => { const b = E('button', '', x); b.type = 'button'; b.onclick = () => { A.push(x); draw(true); }; op.append(b); });
+      else { const n = E('input'), b = E('button', 'fill', 'Next'), e = E('span', 'err'); n.maxLength = q.max; n.placeholder = q.input; n.setAttribute('aria-label', q.input); n.autocomplete = 'off'; b.type = 'button';
+        const ok = () => { const v = n.value.trim(); if (!v) { e.textContent = 'Please type a name first.'; return; } A.push(v); draw(true); }; b.onclick = ok; n.onkeydown = v => { if (v.key === 'Enter') { v.preventDefault(); ok(); } }; op.append(n, b, e); }
+      if (focus) { const f = op.querySelector('input,button'); f && f.focus({ preventScroll: true }); }
+    } else {
+      const urgent = A[2] === Q[2].o[0]; log.append(E('div', 'bub', urgent ? 'Thank you. If it’s serious, please call now instead of waiting for a reply.' : 'Thank you. Send this on WhatsApp and the clinic can take it from there.'));
+      const b = E('button', 'fill', 'Open in WhatsApp'); b.type = 'button'; b.onclick = () => window.open('https://wa.me/233552046928?text=' + encodeURIComponent(['Hello Dr Sackey Veterinary Clinic.', '', 'Pet: ' + A[1] + ' (' + A[0].toLowerCase() + ')', 'Reason: ' + A[2], 'When: ' + A[3]].join('\n')), '_blank');
+      const c = E('a', 'go', 'Call 055 204 6928'); c.href = 'tel:+233552046928'; urgent ? op.append(c, b) : op.append(b, c); if (focus) op.firstChild.focus({ preventScroll: true });
+    }
+  }
+  $('back').onclick = () => { A.pop(); draw(true); }; draw(false);
+  document.querySelectorAll('.emb nav a').forEach(a => a.onclick = () => { a.closest('details').open = false; });
+})();
+</script>
+
+<!-- jb-credit -->
+<div class="jb-credit" style="all:revert;display:block;margin:0;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));background:#111;color:#cfcfcf;font:500 13px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;text-align:center;position:relative;z-index:1">Website designed by <b style="color:#fff;white-space:nowrap">Joseph Bortey</b> · <a href="tel:+233265768743" style="color:#fff;text-decoration:underline;white-space:nowrap">026 576 8743</a></div>
+<style>@media (max-width:760px){.jb-credit{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}}</style>
+<img src="https://hits.sh/josephbortey2003-droid.github.io/drsackey-demo.svg" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none" referrerpolicy="no-referrer" loading="eager">
+</body>
+</html>
